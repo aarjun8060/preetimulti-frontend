@@ -1,0 +1,292 @@
+#Alladdress .profile-my_form_signup_profile {
+  padding: 30px;
+  background-color: white;
+  box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+  border-radius: 10px;
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+
+#Alladdress .profile-goBack {
+  position: absolute;
+  top: 40px;
+  left: 20px;
+
+}
+
+#Alladdress .profile-login_head {
+  font-size: 28px;
+  color: #000;
+  font-weight: 600;
+}
+
+#Alladdress .profile-back {
+  height: 45px;
+  background-color: rgb(11 88 132);
+  ;
+  color: white;
+  width: 45px;
+  border: none;
+  border-radius: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+#Alladdress .profile-lefticon {
+  font-size: 22px;
+}
+
+#Alladdress .profile-pro1 {
+  position: relative;
+}
+#Alladdress .pro1 {
+  margin-bottom: 20px;
+}
+#Alladdress .flxx {
+display: flex;
+gap:20px;
+}
+
+
+
+#Alladdress .address-edit {
+  
+    /* height: 30px; */
+    padding: 5px 10px 5px 10px;
+    /* padding-right: 10px; */
+    background-color: #0B5884;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 12px;
+}
+#Alladdress .address-dlt {
+    padding: 5px 10px 5px 10px;
+    background-color: #F11C5C;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+#Alladdress .profile-profile_img {
+  height: 100px;
+  background-color: rgb(11 88 132);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+#Alladdress .profile-inner_circle {
+  height: 70px;
+  width: 70px;
+  background-color: white;
+  color: #0052CC;
+  font-size: 35px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+}
+
+#Alladdress .profile-inputContainer {
+  position: relative;
+}
+
+#Alladdress .profile-inputField {
+  font-size: 16px;
+}
+
+#Alladdress .profile-icon {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  /* Make sure the icon does not block input clicks */
+}
+
+#Alladdress .profile-submit_bot1 {
+  height: 38px;
+  color: #fff;
+  background-color: rgb(11 88 132);
+
+  border: none;
+  border-radius: 8px;
+  padding-left: 25px;
+  padding-right: 25px;
+  font-weight: 500;
+}
+
+#Alladdress .login_head {
+  font-size: 28px;
+  color: #000;
+  font-weight: 600;
+}
+#Alladdress .h3_head
+{
+  font-size: 25px;
+
+}
+#Alladdress .avtar {
+  width: 120px;
+  border-radius: 50%;
+  margin-bottom: 15px;
+}
+
+#Alladdress .basic {
+  font-size: 19px;
+  color: rgb(191, 45, 130);
+  font-weight: 500;
+}
+
+#Alladdress .info1 {
+  color: #6e829f;
+}
+
+b {
+  color: black;
+}
+
+#Alladdress .my_form_signup_profile {
+  padding: 30px;
+  background-color: white;
+  box-shadow: rgba(17, 17, 26, 0.05) 0px 1px 0px, rgba(17, 17, 26, 0.1) 0px 0px 8px;
+  border-radius: 10px;
+  margin-top: 40px;
+  margin-bottom: 40px;
+  margin-left: 3%;
+  /* margin-right: 3%; */
+}
+#Alladdress .my_profile {
+  padding: 30px;
+  background-color: white;
+  box-shadow: rgba(17, 17, 26, 0.05) 0px 1px 0px, rgba(17, 17, 26, 0.1) 0px 0px 8px;
+  border-radius: 10px;
+  margin-top: 40px;
+  margin-bottom: 40px;
+  margin-left: 2%;
+  margin-right: 3%;
+}
+#Alladdress .side_padd
+{
+  padding-left: 3%;
+  padding-right: 3%;
+  margin-top: 70px;
+}
+#Alladdress .submit_bot1 {
+  height: 38px;
+  color: #fff;
+  background-color: #0b5884;
+  border: none;
+  border-radius: 8px;
+  padding-left: 25px;
+  padding-right: 25px;
+  font-weight: 500;
+}
+#Alladdress .line
+{
+  height: 2px;
+  background-color: #505050;
+  border:none
+}
+
+@media(max-width:1100px) {
+  #Alladdress .profile-goBack {
+      position: absolute;
+      top: 40px;
+      left: 30px;
+  }
+}
+
+@media(max-width:994px) {
+  #Alladdress .profile-my_form_signup_profile {
+      padding: 30px;
+      background-color: white;
+      box-shadow: rgba(14, 30, 37, 0.12) 0px 2px 4px 0px, rgba(14, 30, 37, 0.32) 0px 2px 16px 0px;
+      border-radius: 10px;
+      margin-top: 86px;
+      margin-bottom: 40px;
+  }
+
+  #Alladdress .profile-goBack {
+      position: static;
+      margin-top: 22px;
+  }
+}
+
+@media(max-width:980px) {
+  #Alladdress .profile-goBack {
+      position: static;
+      top: 40px;
+      left: 10px;
+  }
+  #Alladdress .my_form_signup_profile {
+      margin-left: auto;
+  }
+  #Alladdress .my_profile {
+      margin-left: auto;
+      margin-right: auto;
+  }
+  #Alladdress .side_padd {
+      padding-left: 3%;
+      padding-right: 3%;
+      margin-top: 0px;
+  }
+  #Alladdress .my_form_signup_profile {
+      padding: 30px;
+      background-color: white;
+      box-shadow: rgba(17, 17, 26, 0.05) 0px 1px 0px, rgba(17, 17, 26, 0.1) 0px 0px 8px;
+      border-radius: 10px;
+      margin-top: 30px;
+      margin-bottom: 0px;
+      
+  }
+}
+
+@media(max-width:747px) {
+  #Alladdress .profile-my_form_signup_profile {
+      margin-top: 30px;
+  }
+
+  #Alladdress .profile-goBack {
+
+      margin-top: 25px;
+  }
+
+  #Alladdress .profile-back {
+      height: 38px;
+      width:38px;
+      background-color: #0052CC;
+      color: white;
+      padding-left: 15px;
+      padding-right: 15px;
+      border: none;
+      border-radius: 8px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 5px;
+      font-size: 14px;
+  }
+
+  #Alladdress .profile-lefticon {
+      font-size: 19px;
+  }
+
+  #Alladdress .profile-submit_bot1 {
+      height: 38px;
+      color: white;
+      background-color: rgb(11 88 132);
+
+      border: none;
+      border-radius: 8px;
+      padding-left: 25px;
+      padding-right: 25px;
+      font-weight: 500;
+      font-size: 14px;
+  }
+}

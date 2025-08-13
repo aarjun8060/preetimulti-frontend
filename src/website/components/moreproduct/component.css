@@ -1,0 +1,117 @@
+.product_text {
+  padding: 15px 25px 25px 25px;
+}
+
+.big {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start !important;
+  gap: 20px;
+}
+
+.star_icn {
+  color: #0B5884;
+  font-size: 18px;
+
+}
+
+.product_head {
+  font-size: 22px;
+  color: black;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.line2 {
+  height: 2px;
+  color: #0B5884;
+  opacity: 1;
+}
+
+.price {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0px;
+}
+
+.product_card {
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+  border-radius: 8px;
+}
+
+.product_side {
+  padding: 30px 80px 30px 80px;
+}
+
+.product_txt1 {
+  font-size: 13px;
+
+}
+
+.product_card {
+  margin-bottom: 30px;
+}
+
+.Moreproduct_bot {
+  background: #0B5884;
+  display: inline-block;
+  padding: 8px;
+  color: white !important;
+  padding-left: 17px;
+  padding-right: 17px;
+  border-radius: 5px;
+  border: none;
+  height: 40px;
+}
+.hut-image2
+{
+  height:30vh;
+  width:100%;
+}
+
+@media(max-width:990px) {
+  .product_card {
+    margin-bottom: 20px;
+  }
+
+  .product_side {
+    padding: 45px 15px 30px 15px !important;
+  }
+
+  .head_image {
+    height: 220px !important;
+    width: 100%;
+    object-fit: cover;
+  }
+
+  .product_head01 {
+    font-size: 26px !important;
+    color: white;
+    font-family: "Bree Serif", serif;
+  }
+
+}
+
+@media(max-width:700px) {
+  .text-block {
+    position: absolute;
+    top: 67px !important;
+    left: 20px;
+    background-color: rgba(0, 0, 0, 0.467);
+    color: white;
+    padding: 20px;
+    width: 80% !important;
+  }
+  .star_icn {
+    color: #0B5884;
+    font-size: 16px !important;
+}
+.big {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 14px !important;
+  margin-bottom: 7px;;
+}
+}

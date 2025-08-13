@@ -1,0 +1,140 @@
+/* Slider container styles */
+.slider-container {
+  width: 90%;
+  /* Adjust width as needed */
+  margin: 0 auto;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Track that holds all the cards */
+.slider-track {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+/* Each card in the slider */
+.city-card {
+  min-width: 20%;
+  /* Show 5 cards at a time for desktop */
+  box-sizing: border-box;
+  padding: 10px;
+  padding-bottom: 0px;
+  text-align: center;
+}
+
+.city-card img {
+  width: 100%;
+  height: 180px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.city-name {
+  margin-top: 10px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* Buttons for previous and next */
+.slider-button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0, 0, 0, 0.5);
+  border: none;
+  color: white;
+  font-size: 20px;
+  padding: 10px;
+  cursor: pointer;
+  z-index: 4;
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.prev-button {
+  left: 0;
+}
+
+.next-button {
+  right: 0;
+}
+
+.slid-top1 {
+  margin-top: 30px;
+}
+
+/* Make sure the slider adapts on different screen sizes */
+@media (max-width: 1184px) {
+  .city-card {
+    min-width: 28%;
+    box-sizing: border-box;
+    padding: 10px;
+    padding-bottom: 0px;
+    text-align: center;
+}
+
+}
+@media (max-width: 1024px) {
+ .city-card {
+    min-width: 33.33%;
+    /* Show 3 cards at a time for tablets */
+  }
+}
+
+@media (max-width: 768px) {
+  .city-card {
+    min-width: 50%;
+    /* Show 2 cards at a time for mobile */
+  }
+
+  .city-card img {
+    width: 100%;
+    height: 140px;
+    border-radius: 8px;
+  }
+  .city-name {
+    font-size: 14px;
+}
+
+  .slider-container {
+    width: 96%;
+    /* Adjust width as needed */
+    margin: 0 auto;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .slid-top1 {
+    margin-top: 20px;
+  }
+  .slider-button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    border: none;
+    color: white;
+    font-size: 16px;
+    padding: 10px;
+    cursor: pointer;
+    z-index: 6;
+    height:30px;
+    width:30px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .city-card {
+    min-width: 50%;
+    /* Show 2 cards at a time for mobile */
+  }
+}

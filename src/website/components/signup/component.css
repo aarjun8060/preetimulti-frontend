@@ -1,0 +1,130 @@
+#sign1up .error-message {
+    color: red;
+    font-size: 14px;
+    margin-top: 5px;
+}
+#sign1up .password-wrapper {
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+#sign1up .eye-icon {
+    position: absolute;
+    right: 10px;
+    cursor: pointer;
+    color: gray;
+}
+#sign1up .go_submit:disabled {
+    background-color: gray;
+    cursor: not-allowed;
+}
+#sign1up .back1
+{
+    background-image: url('../../../../public/img/stayback.png');
+    padding:20px;
+    height:100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+#sign1up .password-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+  }
+  
+  #sign1up .password-wrapper input {
+    width: 100%;
+    padding-right: 40px; /* Space for the eye icon */
+  }
+  
+  #sign1up .eye-icon {
+    position: absolute;
+    right: 10px;
+    cursor: pointer;
+  }
+#sign1up .login-form
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:95vh;
+
+}
+#sign1up .innerform
+{
+    padding:2.5rem;
+background-color: rgb(255, 255, 255);
+border-radius: 10px;
+margin-top:2%;
+}
+#sign1up .log_in-heading
+{
+    font-size: 30px;
+    font-weight: 600;
+    font-family: "Bree Serif", serif;
+}
+#sign1up .forgot
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+#sign1up .signup
+{
+    color:rgb(72, 25, 190);
+}
+#sign1up .foot_rightreserved
+{
+    position: absolute;
+    bottom: 0px;
+    left:0px;
+    z-index: 1;
+    width:100%;
+    background-color: #0B5884;
+    color:white;
+    padding: 15px;
+
+}
+#sign1up .foot_desc
+{
+    font-size: 14px;
+    text-align: center;
+    margin-bottom: 0px;
+
+}
+#sign1up .go_submit
+{
+    background: #0b5884;
+    display: inline-block;
+    padding: 8px;
+    color: white !important;
+    padding-left: 37px;
+    padding-right: 37px;
+    border-radius: 9px;
+    border: none;
+    height: 40px;
+}
+
+
+
+@media(max-width:890px)
+{
+    #sign1up .noserch .mobile-search-bar {
+        display: none;
+      }
+      #sign1up .innerform {
+        padding: 15px;
+        background-color: rgb(255, 255, 255);
+        border-radius: 10px;
+        margin-top: 70px;
+    }
+    #sign1up .back1 {
+       
+        padding: 1px;
+        height: 100%;
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-attachment: fixed;
+    }
+}

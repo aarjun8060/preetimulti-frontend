@@ -1,0 +1,122 @@
+.back1
+{
+    background-image: url('../../../../public/img/stayback.png');
+    padding:20px;
+    height:100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.password-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+  }
+  
+  .password-wrapper input {
+    width: 100%;
+    padding-right: 40px; /* Space for the eye icon */
+  }
+  
+  .eye-icon {
+    position: absolute;
+    right: 10px;
+    cursor: pointer;
+  }
+.login-form
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:95vh;
+
+}
+.innerform
+{
+    padding:2.5rem;
+background-color: rgb(255, 255, 255);
+border-radius: 10px;
+margin-top:2%;
+}
+.log_in-heading
+{
+    font-size: 30px;
+    font-weight: 600;
+    font-family: "Bree Serif", serif;
+}
+.forgot
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.signup
+{
+    color:rgb(72, 25, 190);
+}
+.foot_rightreserved
+{
+    position: absolute;
+    bottom: 0px;
+    left:0px;
+    z-index: 1;
+    width:100%;
+    background-color: #0B5884;
+    color:white;
+    padding: 15px;
+
+}
+.foot_desc
+{
+    font-size: 14px;
+    text-align: center;
+    margin-bottom: 0px;
+
+}
+.go_submit
+{
+    background: #0b5884;
+    display: inline-block;
+    padding: 8px;
+    color: white !important;
+    padding-left: 37px;
+    padding-right: 37px;
+    border-radius: 9px;
+    border: none;
+    height: 40px;
+}
+@media(max-width:900px)
+{
+    .innerform {
+        padding: 15px;
+        background-color: rgb(255, 255, 255);
+        border-radius: 10px;
+        margin-top: 0%;
+    }
+    .login-form {
+        display: flex
+    ;
+        justify-content: center;
+        align-items: center;
+        height: 90vh;
+    }
+    .back1 {
+        padding: 0px;
+        height: 100vh;
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+    .log_in-heading {
+        font-size: 25px;
+        font-weight: 500;
+        font-family: "Bree Serif", serif;
+    }
+    #forgot .back1 {
+        
+        padding: 20px;
+        height: 90vh;
+        background-repeat: no-repeat;
+        background-size: cover;
+        overflow: hidden;
+    }
+}

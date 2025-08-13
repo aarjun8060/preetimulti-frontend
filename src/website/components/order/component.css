@@ -1,0 +1,118 @@
+.my_table> thead > tr> th
+{
+  padding: 14px;
+}
+.my_table> tbody > tr> td
+{
+  padding: 20px;
+}
+#checkout
+{
+  box-shadow: rgba(17, 17, 26, 0.1) 0px 0px 16px;
+  padding: 15px;
+  margin-bottom: 40px;
+}
+
+.Customer_opt
+{
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  margin-top: 20px;
+}
+.Customer_desc
+{
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.checkout_flx
+{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+/* .checkout_bot {
+  height: 38px;
+  padding-left: 30px;
+  padding-right: 30px;
+  background-color: #0B5884;
+  color: white;
+  border: none;
+  border-radius:0px  8px 8px 0px;
+} */
+.checkout_inp
+{
+  height: 38px;
+  border-radius:8px  0px 0px 8px;
+
+}
+.customer_top
+{
+  margin-top: 20px;
+  
+}
+.roww_top
+{
+  margin-top: 20px;
+  margin-bottom: 20px;
+  margin-left:7%;
+  margin-right:7%;
+  padding:30px;
+  box-shadow: rgba(17, 17, 26, 0.1) 0px 0px 16px;
+}
+.radio_form
+{
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap:40px;
+    width: 100%;
+    padding: 0.6rem .75rem;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--bs-body-color);
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    background-color: var(--bs-body-bg);
+    background-clip: padding-box;
+    border: var(--bs-border-width) solid var(--bs-border-color);
+    border-radius: var(--bs-border-radius);
+    transition: border-color .15s ease-in-out, box-shadow .15s ease-in-out;
+    margin-bottom:20px;
+    
+}
+.radio_form> label
+{
+  margin-bottom: 0px;
+}
+.radio_form:focus {
+  color: var(--bs-body-color);
+  background-color: var(--bs-body-bg);
+  border-color: #86b7fe;
+  outline: 0;
+  box-shadow: 0 0 0 .25rem rgba(13, 110, 253, .25);
+}
+.pending
+{
+  background-color: red;
+  padding:3px 8px;
+  border-radius: 5px;
+  color: white;
+}
+.delivered
+{
+  background-color: orange;
+  padding:3px 8px;
+  border-radius: 5px;
+  color: white;
+}
+.process
+{
+  background-color: rgb(42, 60, 133);
+  padding:3px 8px;
+  border-radius: 5px;
+  color: white;
+}

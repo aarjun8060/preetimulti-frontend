@@ -1,0 +1,132 @@
+.about-my-top
+{
+  margin-top: 120px;
+}
+.about-head1
+{
+  font-size: 40px;
+  color:black;
+  text-align: center;
+  letter-spacing: 1.9px;
+
+}
+.about-desc1
+{
+  font-size: 17px;
+  color:rgb(74, 74, 74);
+  text-align: center;
+  letter-spacing: 1.8px;
+  line-height: 34px;
+  font-weight: 500;
+
+}
+.my_flex3 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 70px;
+}
+.innfinder>.inn_txt {
+  font-size: 30px;
+  letter-spacing: 0.3px;
+  font-weight: 600;
+  line-height: 45px;
+}
+.innfinder>.inn_txt2 {
+  font-size: 17px;
+  font-weight: 300;
+  letter-spacing: 0.6px;
+  /* line-height: 35px; */
+  color:rgb(74, 74, 74);
+  margin-top: 0px;
+  line-height: 34px;
+}
+.pre_sec1 {
+  width: 80%;
+}
+.my_flex2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 90px;
+}
+video{
+  width:100%;
+  /* padding-right:60px;
+  padding-left:60px; */
+  height:auto;
+  object-fit:cover;
+  margin-top:80px;
+}
+.team-head
+{
+  font-size: 35px;
+    /* font-weight: 600; */
+    margin-bottom: 50px;
+    font-family: "Bree Serif", serif;
+}
+.team
+{
+  /* margin-top:60px; */
+  padding-left:10%;
+  padding-right:10%;
+  padding-top: 5%;
+  padding-bottom: 3%;
+  background-color: #F4F4F4;
+}
+.founder
+{
+  color:#3490A0;
+  margin-bottom: 2px;
+  margin-top:10px;
+}
+.founder-name
+{
+  color:#121313;
+  margin-bottom: 6px;
+  margin-top:1px;
+  font-size: 18px;
+}
+@media(max-width:800px)
+{
+  .about-my-top {
+    margin-top: 30px;
+  }
+  .my_flex2 {
+    display: flex
+;
+    justify-content: center;
+    align-items: center;
+    margin-top: 40px;
+    gap:20px;
+
+}
+.my_flex3 {
+  display: flex
+;
+  justify-content: center;
+  align-items: center;
+  margin-top: 20px;
+  flex-direction: column-reverse;
+  gap: 20px;
+}
+video {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  margin-top: 30px;
+  margin-bottom: 60px;
+}
+.team-card
+{
+  margin-bottom: 30px;
+}
+.team {
+  /* margin-top: 60px; */
+  padding-left: 6%;
+  padding-right: 6%;
+  padding-top: 5%;
+  padding-bottom: 3%;
+  background-color: #F4F4F4;
+}
+}

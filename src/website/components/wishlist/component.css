@@ -1,0 +1,69 @@
+#wishh  .product_text
+{
+padding: 15px 25px 25px 25px;
+}
+#wishh  .my-top {
+  margin-top: 3%;
+}
+#wishh .big
+{
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap:20px;
+}
+#wishh .star_icn
+{
+  color:#0B5884;
+  font-size: 18px;
+
+}
+#wishh .product_head
+{
+  font-size: 20px;
+  color: black;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+#wishh .line2
+{
+  height:2px;
+  color: #0B5884;
+  opacity: 1;
+}
+#wishh .price
+{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap:0px;
+}
+#wishh .product_card
+{
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+  border-radius: 8px;
+}
+#wishh .product_side
+{
+  padding: 30px 80px 30px 80px;
+}
+#wishh .product_txt1
+{
+  font-size: 15px;
+
+}
+#wishh .product_card {
+  margin-bottom: 30px;
+}
+@media(max-width:990px)
+{
+ #wishh  .product_card {
+    margin-bottom: 20px;
+  }
+  #wishh .product_head {
+    font-size: 20px;
+    color: black;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+}

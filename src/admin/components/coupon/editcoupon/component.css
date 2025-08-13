@@ -1,0 +1,294 @@
+.image-container {
+    position: relative;
+    display: inline-block;
+    margin: 10px;
+  }
+  
+   .product-preview-img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 5px;
+  }
+  
+   .delete-btn {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    background: red;
+    color: white;
+    cursor: pointer;
+    /* padding: 5px; */
+    position: absolute;
+    right: 5px;
+    top: 5px;
+    height: 30px;
+    width: 30px;
+    display: flex
+;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  #editcoupon .profile-my_form_signup_profile {
+    padding: 30px;
+    background-color: white;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+    border-radius: 10px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+#editcoupon .profile-goBack {
+    position: absolute;
+    top: 40px;
+    left: 20px;
+
+}
+
+#editcoupon .profile-login_head {
+    font-size: 28px;
+    color: #000;
+    font-weight: 600;
+}
+
+#editcoupon .profile-back {
+    height: 45px;
+    background-color: #0052CC;
+    color: white;
+    width: 45px;
+    border: none;
+    border-radius: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+#editcoupon .profile-lefticon {
+    font-size: 22px;
+}
+
+#editcoupon .profile-pro1 {
+    position: relative;
+}
+
+#editcoupon .profile-profile_img {
+    height: 100px;
+    background-color: #0052CC;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+#editcoupon .profile-inner_circle {
+    height: 70px;
+    width: 70px;
+    background-color: white;
+    color: #0052CC;
+    font-size: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+}
+
+#editcoupon .profile-inputContainer {
+    position: relative;
+}
+
+#editcoupon .profile-inputField {
+    font-size: 16px;
+}
+
+#editcoupon .profile-icon {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+    /* Make sure the icon does not block input clicks */
+}
+
+#editcoupon .profile-submit_bot1 {
+    height: 38px;
+    color: #fff;
+    background-color: #0052cc;
+    border: none;
+    border-radius: 8px;
+    padding-left: 25px;
+    padding-right: 25px;
+    font-weight: 500;
+}
+
+#editcoupon .login_head {
+    font-size: 28px;
+    color: #000;
+    font-weight: 600;
+}
+#editcoupon .h3_head
+{
+    font-size: 25px;
+
+}
+#editcoupon .avtar {
+    width: 120px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+#editcoupon .basic {
+    font-size: 19px;
+    color: rgb(191, 45, 130);
+    font-weight: 500;
+}
+
+#editcoupon .info1 {
+    color: #6e829f;
+}
+
+b {
+    color: black;
+}
+
+#editcoupon .my_form_signup_profile {
+    padding: 30px;
+    background-color: white;
+    box-shadow: rgba(17, 17, 26, 0.05) 0px 1px 0px, rgba(17, 17, 26, 0.1) 0px 0px 8px;
+    border-radius: 10px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    margin-left: 3%;
+    /* margin-right: 3%; */
+}
+#editcoupon .my_profile {
+    padding: 30px;
+    background-color: white;
+    box-shadow: rgba(17, 17, 26, 0.05) 0px 1px 0px, rgba(17, 17, 26, 0.1) 0px 0px 8px;
+    border-radius: 10px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    margin-left: 2%;
+    margin-right: 3%;
+}
+#editcoupon .side_padd
+{
+    padding-left: 3%;
+    padding-right: 3%;
+    margin-top: 0px;
+}
+#editcoupon .submit_bot1 {
+    height: 38px;
+    color: #fff;
+    background-color: #0052cc;
+    border: none;
+    border-radius: 8px;
+    padding-left: 25px;
+    padding-right: 25px;
+    font-weight: 500;
+}
+#editcoupon .line
+{
+    height: 2px;
+    background-color: #505050;
+    border:none
+}
+
+@media(max-width:1100px) {
+    #editcoupon .profile-goBack {
+        position: absolute;
+        top: 40px;
+        left: 30px;
+    }
+}
+
+@media(max-width:994px) {
+    #editcoupon .profile-my_form_signup_profile {
+        padding: 30px;
+        background-color: white;
+        box-shadow: rgba(14, 30, 37, 0.12) 0px 2px 4px 0px, rgba(14, 30, 37, 0.32) 0px 2px 16px 0px;
+        border-radius: 10px;
+        margin-top: 86px;
+        margin-bottom: 40px;
+    }
+
+    #editcoupon .profile-goBack {
+        position: static;
+        margin-top: 22px;
+    }
+}
+
+@media(max-width:980px) {
+    #editcoupon .profile-goBack {
+        position: static;
+        top: 40px;
+        left: 10px;
+    }
+    #editcoupon .my_form_signup_profile {
+        margin-left: auto;
+    }
+    #editcoupon .my_profile {
+        margin-left: auto;
+        margin-right: auto;
+    }
+    #editcoupon .side_padd {
+        padding-left: 3%;
+        padding-right: 3%;
+        margin-top: 0px;
+    }
+    #editcoupon .my_form_signup_profile {
+        padding: 30px;
+        background-color: white;
+        box-shadow: rgba(17, 17, 26, 0.05) 0px 1px 0px, rgba(17, 17, 26, 0.1) 0px 0px 8px;
+        border-radius: 10px;
+        margin-top: 30px;
+        margin-bottom: 0px;
+        
+    }
+}
+
+@media(max-width:747px) {
+    #editcoupon .profile-my_form_signup_profile {
+        margin-top: 30px;
+    }
+
+    #editcoupon .profile-goBack {
+
+        margin-top: 25px;
+    }
+
+    #editcoupon .profile-back {
+        height: 38px;
+        width:38px;
+        background-color: #0052CC;
+        color: white;
+        padding-left: 15px;
+        padding-right: 15px;
+        border: none;
+        border-radius: 8px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 5px;
+        font-size: 14px;
+        margin-top: 40px;
+    }
+
+    #editcoupon .profile-lefticon {
+        font-size: 19px;
+    }
+
+    #editcoupon .profile-submit_bot1 {
+        height: 38px;
+        color: white;
+        background-color: #0052CC;
+        border: none;
+        border-radius: 8px;
+        padding-left: 25px;
+        padding-right: 25px;
+        font-weight: 500;
+        font-size: 14px;
+    }
+}

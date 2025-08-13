@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="preetimulti logo">
+  <title>preetimulti — B2B Grocery & Departmental</title>
+  <desc>Minimal, backgroundless logo with a green cart icon and navy wordmark.</desc>
+
+  <!-- Colors -->
+  <!-- Brand Green: #1E8D5A, Brand Navy: #0E2A47 -->
+
+  <!-- Cart Icon -->
+  <g id="cart" transform="translate(40,80)" fill="none" stroke="#1E8D5A" stroke-width="22" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Handle -->
+    <path d="M20,10 h70" />
+    <!-- Cart body outline -->
+    <path d="M90,10 h110 a20,20 0 0 1 19,15 l30,120 a24,24 0 0 1 -23,29 H120 a24,24 0 0 1 -23,-19 L70,40 H20" />
+    <!-- Basket rim -->
+    <path d="M95,54 H285" />
+    <!-- Inner shelves / boxes -->
+    <rect x="120" y="70" width="55" height="40" rx="6" />
+    <rect x="185" y="70" width="75" height="40" rx="6" />
+    <rect x="120" y="120" width="140" height="40" rx="6" />
+    <!-- Wheels -->
+    <g fill="#1E8D5A" stroke="none">
+      <circle cx="150" cy="210" r="22" />
+      <circle cx="270" cy="210" r="22" />
+    </g>
+  </g>
+
+  <!-- Wordmark -->
+  <g id="wordmark" transform="translate(410,170)" fill="#0E2A47">
+    <text x="0" y="0" font-family="Inter, Poppins, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif"
+          font-weight="800" font-size="110" letter-spacing="1">
+      preetimulti
+    </text>
+    <!-- Tagline (toggle visibility by setting display to none or remove entirely) -->
+    <text x="4" y="70" font-family="Inter, Poppins, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif"
+          font-weight="600" font-size="34" letter-spacing="3" fill="#0E2A47" opacity="0.9">
+      B2B GROCERY &amp; DEPARTMENTAL
+    </text>
+  </g>
+</svg>

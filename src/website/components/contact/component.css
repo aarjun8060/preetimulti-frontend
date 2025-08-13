@@ -1,0 +1,82 @@
+.contact-top
+{
+  margin-top:70px;
+}
+.message-head
+{
+  font-size:50px;
+  font-family: "Bree Serif", serif;
+}
+.message-txt
+{
+  font-size: 16px;
+  line-height: 35px;
+  color:#787777;
+}
+.mrinpp
+{
+  margin-bottom: 30px;
+  height:45px;
+}
+.form-top
+{
+  margin-top:30px;
+}
+.social-icon
+{
+  height:40px;
+  width: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center; 
+  background-color: black;
+  color: white;
+  font-size: 19px;
+  border-radius: 50%;
+}
+.social
+{
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  text-align: center;
+  gap:15px;
+  margin-top: 30px;
+}
+.add-top
+{
+  margin-top: 40px;
+  padding-left: 10%;
+  padding-right: 10%;
+
+}
+.add-address
+{
+  padding: 20px;
+  box-shadow: rgba(17, 17, 26, 0.1) 0px 0px 16px;
+  margin-bottom: 50px;
+}
+.location-map{
+  font-size: 35px;
+  color:#0B5884;
+}
+.add-txt
+{
+  margin-bottom: 5px;
+  font-size: 22px;
+  color:black
+}
+.add-txt1
+{
+  margin-bottom: 5px;
+  font-size: 16px;
+}
+@media(max-width:900px)
+{
+  .add-top {
+    margin-top: 40px;
+    padding-left: 4%;
+    padding-right: 4%;
+}
+}

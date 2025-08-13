@@ -1,0 +1,42 @@
+.about_back
+{
+    position: relative;
+    padding-left: 40px;
+    
+}
+.about_hut
+{
+  position: absolute;
+  height:500px;
+  left:10%;
+
+}
+.about_txt
+{
+  font-size: 26px;
+  font-weight: 500;
+  font-family: "Bree Serif", serif;
+}
+.flx
+{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+@media(max-width:900px)
+{
+  .product_qside {
+    padding: 45px 15px 30px 15px;
+}
+.about_back {
+  position: relative;
+  padding-left: 0px;
+}
+.about_hut
+{
+  display: none;
+}
+.flx {
+  margin-top: 30px;
+}
+}
