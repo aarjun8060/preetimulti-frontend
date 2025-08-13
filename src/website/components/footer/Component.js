@@ -95,7 +95,9 @@ const Component = () => {
             <div className="row inner_footer">
               <div className="col-xl-1"></div>
               <div className="col-xl-3 col-lg-3 col-md-6">
-                <h3 className="logo_txt">Logo</h3>
+                            <Link to="/" className="my_link">
+                                <img src="img/logo.png" alt="logo" placeholder="logo"  className="logo_stay"/>
+                            </Link>
                 <p className="foot-descc">
                   Your trusted online destination for premium products and
                   exceptional shopping experiences. We're committed to quality,
@@ -133,10 +135,10 @@ const Component = () => {
               <div className="col-xl-3 col-lg-3 col-md-6 col-12 ab">
                 <h4>Contact</h4>
                 <p className="mt-4 foot-desc">
-                  support@example.com 972 Westheimer Santa Ana,
+                  Om shiv Colony, P.no 22, jhotwara Jaipur, Rajasthan 302012
                 </p>
-                <p className="foot-descc">Illinois, USA</p>
-                <p className="foot-descc">1-800-123-4567</p>
+                <p className="foot-descc">India</p>
+                {/* <p className="foot-descc">1-800-123-4567</p> */}
               </div>
               <div className="col-xl-1 "></div>
             </div>

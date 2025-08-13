@@ -93,10 +93,7 @@ const Component = () => {
         <header className="header" id="header">
           <section className="wrapper2">
             <Link to="/" className="my_link">
-              <div className="brand">
-                {/* <h3 className="logo_stay">Logo</h3> */}
-                <img src={"img/logo.svg"} alt="logo" placeholder="logo" />
-              </div>
+                <img src="img/logo.png" alt="logo" placeholder="logo"  className="logo_stay"/>
             </Link>
             {/* <Link to="/" className="my_link"> */}
             <div className="search-bar">
