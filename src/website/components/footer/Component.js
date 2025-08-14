@@ -113,12 +113,19 @@ const Component = () => {
               </div>
               <div className="col-xl-2 col-lg-3 col-md-6 col-6 ab">
                 <h4>Quick Links</h4>
-                <p className="mt-4 foot-desc">Our Story</p>
+                {/* <p className="mt-4 foot-desc">Our Story</p>
                 <p className="foot-descc">Shipping Info</p>
                 <p className="mt-4 foot-desc">Size Guide</p>
-                <p className="foot-descc">Return Policy</p>
-                <p className="foot-descc">Terms of Service</p>
+                <p className="foot-descc">Return Policy</p> */}
+                <Link to={"/terms"}>
+                  <p className="foot-descc">Terms of Service</p>
+                </Link>
+                <Link to="/privacy">  
                 <p className="foot-descc">Privacy Policy</p>
+                </Link>
+                <Link to="/contact">
+                  <p className="foot-descc">Contact Us</p>
+                </Link>
                 <p className="foot-descc">Contact Us</p>
               </div>
               <div className="col-xl-2 col-lg-3 col-md-6 col-6 ab">
