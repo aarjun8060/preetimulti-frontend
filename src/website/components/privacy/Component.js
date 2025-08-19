@@ -26,10 +26,10 @@ const Component = () => {
 
               <h4 className="privacy-head"><b>1. Introduction</b></h4>
               <p className="privacy-txt">
-                Welcome to <strong>Intellect tree Technologies</strong>.
+                Welcome to <strong>Preeti multimillenium private limited</strong>.
               </p>
               <p className="privacy-txt">
-                <strong>Intellect tree Technologies</strong> operates <strong>preetimulti.com</strong>.
+                <strong>Preeti multimillenium private limited</strong> operates <strong>preetimulti.com</strong>.
               </p>
               <p className="privacy-txt">
                 Our Privacy Policy governs your visit to <strong>preetimulti.com</strong>, and explains how we collect, safeguard and disclose information that results from your use of our Service.
@@ -43,7 +43,7 @@ const Component = () => {
 
               <h4 className="privacy-head"><b>2. Definitions</b></h4>
               <p className="privacy-txt">
-                <strong>SERVICE</strong> means the preetimulti.com website operated by Intellect tree Technologies.
+                <strong>SERVICE</strong> means the preetimulti.com website operated by Preeti multimillenium private limited.
               </p>
               <p className="privacy-txt">
                 <strong>PERSONAL DATA</strong> means data about a living individual who can be identified from those data (or from those and other information either in our possession or likely to come into our possession).
@@ -142,7 +142,7 @@ const Component = () => {
 
               <h4 className="privacy-head"><b>5. Use of Data</b></h4>
               <p className="privacy-txt">
-                Intellect tree Technologies uses the collected data for various purposes:
+                Preeti multimillenium private limited uses the collected data for various purposes:
               </p>
               <p className="privacy-txt">
                 • to provide and maintain our Service<br/>
@@ -179,7 +179,7 @@ const Component = () => {
                 Your consent to this Privacy Policy followed by your submission of such information represents your agreement to that transfer.
               </p>
               <p className="privacy-txt">
-                Intellect tree Technologies will take all the steps reasonably necessary to ensure that your data is treated securely and in accordance with this Privacy Policy and no transfer of your Personal Data will take place to an organisation or a country unless there are adequate controls in place including the security of your data and other personal information.
+                Preeti multimillenium private limited will take all the steps reasonably necessary to ensure that your data is treated securely and in accordance with this Privacy Policy and no transfer of your Personal Data will take place to an organisation or a country unless there are adequate controls in place including the security of your data and other personal information.
               </p>
 
               <h4 className="privacy-head"><b>8. Disclosure of Data</b></h4>

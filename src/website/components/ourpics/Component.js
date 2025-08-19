@@ -15,7 +15,7 @@ const Component = () => {
         <div className="product_side">
           <div className="container-fluid">
             <div className="row ">
-              <img src="img/use1.png" className="img-fluid about" alt="No-data" /> 
+              <img src="img/7151056.jpg" className="img-fluid about" alt="No-data" /> 
               
             </div>
           </div>

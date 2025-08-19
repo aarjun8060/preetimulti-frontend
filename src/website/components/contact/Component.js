@@ -72,15 +72,15 @@ const Component = () => {
           <div className="col-md-5">
             <h3 className="message-head">Leave us a message</h3>
             <p className="message-txt">
-              Have questions about our gift cards? Whether you need help choosing the right one, checking your balance, redeeming a card, or facing any issues—we’re just a message away!
+             Whether you need help tracking a delivery, checking product availability, managing your account, or facing any issues—we’re just a message away!
             </p>
-            <div className="social">
+            {/* <div className="social">
               <div className="social-icon"><i className="ri-whatsapp-line"></i></div>
               <div className="social-icon"><i className="ri-instagram-line"></i></div>
               <div className="social-icon"><i className="ri-mail-open-line"></i></div>
               <div className="social-icon"><i className="ri-linkedin-line"></i></div>
               <div className="social-icon"><i className="ri-youtube-line"></i></div>
-            </div>
+            </div> */}
           </div>
           <div className="col-md-7">
             <form onSubmit={handleSubmit} className="form-top">
@@ -147,25 +147,24 @@ const Component = () => {
             <div className="add-address">
             <i class="ri-map-pin-line location-map"></i>
             <p className="add-txt">Service Area</p>
-            <p className="add-txt1">Whole of Greater Toronto Area</p>
+            <p className="add-txt1">Om shiv Colony, P.no 22, jhotwara Jaipur, Rajasthan 302012</p>
             </div>
           </div>
           <div className="col-lg-4 col-md-6 col-sm-12">
             <div className="add-address">
             {/* <i class="ri-map-pin-line "></i> */}
             <i class="ri-phone-line location-map"></i>
-            <p className="add-txt">Service Area</p>
-            <p className="add-txt1">Whole of Greater Toronto Area</p>
+            <p className="add-txt">Contact Number</p>
+            <p className="add-txt1">+91 9311535801</p>
             </div>
           </div>
-          <div className="col-lg-4 col-md-6 col-sm-12">
+          {/* <div className="col-lg-4 col-md-6 col-sm-12">
             <div className="add-address">
-            <i class="ri-mail-send-line location-map"></i>
-            {/* <i class="ri-map-pin-line "></i> */}
-            <p className="add-txt">Service Area</p>
-            <p className="add-txt1">Whole of Greater Toronto Area</p>
+            <i class="ri-map-pin-line "></i>
+            <p className="add-txt">Email Id</p>
+            <p className="add-txt1"></p>
             </div>
-          </div>
+          </div> */}
         </div>
         </div>
       </div>

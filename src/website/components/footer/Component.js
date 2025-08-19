@@ -96,20 +96,21 @@ const Component = () => {
               <div className="col-xl-1"></div>
               <div className="col-xl-3 col-lg-3 col-md-6">
                             <Link to="/" className="my_link">
-                                <img src="img/logo.png" alt="logo" placeholder="logo"  className="logo_stay"/>
+                                <img src="/img/logo.png" alt="logo" placeholder="logo"  className="logo_stay"/>
                             </Link>
+      <p>Preeti multimillenium private limited</p>
                 <p className="foot-descc">
                   Your trusted online destination for premium products and
                   exceptional shopping experiences. We're committed to quality,
                   customer satisfaction, and making your shopping journey
                   memorable.
                 </p>
-                <div className="social_media">
+                {/* <div className="social_media">
                   <i className="ri-instagram-line"></i>
                   <i className="ri-facebook-circle-fill"></i>
                   <i className="ri-twitter-line"></i>
                   <i className="ri-linkedin-line"></i>
-                </div>
+                </div> */}
               </div>
               <div className="col-xl-2 col-lg-3 col-md-6 col-6 ab">
                 <h4>Quick Links</h4>
@@ -126,7 +127,7 @@ const Component = () => {
                 <Link to="/contact">
                   <p className="foot-descc">Contact Us</p>
                 </Link>
-                <p className="foot-descc">Contact Us</p>
+                {/* <p className="foot-descc">Contact Us</p> */}
               </div>
               <div className="col-xl-2 col-lg-3 col-md-6 col-6 ab">
                 <h4>Links</h4>
@@ -137,7 +138,7 @@ const Component = () => {
                 </p>
                 <p className="foot-descc">Career</p>
                 <p className="foot-descc">Customer support</p>
-                <p className="foot-descc">Blog</p>
+                {/* <p className="foot-descc">Blog</p> */}
               </div>
               <div className="col-xl-3 col-lg-3 col-md-6 col-12 ab">
                 <h4>Contact</h4>
@@ -150,6 +151,8 @@ const Component = () => {
               <div className="col-xl-1 "></div>
             </div>
           </div>
+
+          
         </div>
       </div>
     </>

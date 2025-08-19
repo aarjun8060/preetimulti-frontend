@@ -128,8 +128,8 @@ const API_ENDPOINTS = {
         SIMILAR: `/api/v1/website/similer`,
     },
     // BASE_URL : "http://localhost:8000",
-    IMAGE_URL : "http://localhost:8000",
-    BASE_URL : "http://localhost:8000"
+    IMAGE_URL : "https://api.preetimulti.com",
+    BASE_URL : "https://api.preetimulti.com"
 };
 
 export default API_ENDPOINTS;

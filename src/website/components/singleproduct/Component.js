@@ -142,7 +142,9 @@ const Component = () => {
                 <div className="c">
                   <div className="location">
                     <p className="mb-0 address">{product?.name}</p>
-                    <p className="price-details mb-1">Gofig Price ₹ {product?.confirm_price} <span className="mrp1">₹{product?.actual_price} </span> <span className="off50"> 50% off</span></p>
+                    <p className="price-details mb-1">Gofig Price ₹ {product?.confirm_price} 
+                  
+                    </p>
                     <p className="price-details2 mb-1">Quantity</p>
                     <div className="flex items-center gap-4 p-4 bg-gray-100 rounded-lg w-max quantityyy">
                       <button onClick={decreaseQuantity} className="p-2 bg-gray-300 rounded-full hover:bg-gray-400 transition">
@@ -161,7 +163,9 @@ const Component = () => {
                 <div className="our_form singlep">
                   <div className="form_inner">
                     <p className="mb-0 address2">{product?.name}</p>
-                    <p className="price-details2">Gofig Price ₹ {product?.confirm_price} <span className="mrp1">₹{product?.actual_price}</span> <button className="off-disount">50% off</button></p>
+                    <p className="price-details2">Gofig Price ₹ {product?.confirm_price} 
+                    {/* <span className="mrp1">₹{product?.actual_price}</span> <button className="off-disount">50% off</button> */}
+                    </p>
                     {product?.vendor_id && product?.vendor_id?.upiCode && (
                       <p className="price-details2 mb-1">UPI ID:- {product?.vendor_id?.upiCode}</p>
                     )}
